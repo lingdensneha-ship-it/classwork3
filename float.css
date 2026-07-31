@@ -1,0 +1,10 @@
+#left{
+    float:left;
+    background:red;
+    width:50%;
+}
+#right{
+    float:right;
+    background:greenyellow;
+}
+#clr{clear:both}

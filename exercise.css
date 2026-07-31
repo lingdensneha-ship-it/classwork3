@@ -1,0 +1,23 @@
+#header{
+    background-color: aqua;
+    width:100%;
+}
+#menu{
+    background-color: red;
+}
+#left{
+    float:left;
+    background:grey;
+    width:50%;
+}
+#right{
+    float:right;
+    background:pink;
+    width:50%;
+}
+#last{
+    clear:both;
+    background-color:blue;
+    width:100%
+}
+#clr{clear:both}

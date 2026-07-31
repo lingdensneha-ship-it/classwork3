@@ -1,0 +1,5 @@
+
+div:first-child{background-color:darkorange;display:none;}
+div:nth-child(2){background-color:bisque;display:inline-block;}
+div:nth-child(3){background-color:greenyellow;display:inline-block;}
+
